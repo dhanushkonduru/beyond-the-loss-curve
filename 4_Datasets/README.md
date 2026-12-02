@@ -2,7 +2,7 @@
 
 ## `who_benchmark/`
 
-The benchmark used in the main study, built by `code/generate_dataset.py` from the WHO Global Health Observatory: 100 countries, five indicators each, four question–answer phrasings per indicator (2,000 trained pairs).
+The benchmark used in the main study, built by `2_Source code/pipeline/generate_dataset.py` from the WHO Global Health Observatory: 100 countries, five indicators each, four question–answer phrasings per indicator (2,000 trained pairs).
 
 | File | Contents |
 |---|---|
